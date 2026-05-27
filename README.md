@@ -17,7 +17,7 @@
 ---
 
 ### 🐍 Contribution Journey
-![Snake Animation](https://github.com/venomarmaan/venomarmaan/blob/output/github-snake-dark.svg)
+![Snake Animation](https://github.com/armaansingh03/armaansingh03/blob/output/github-snake-dark.svg)
 
 ---
 
