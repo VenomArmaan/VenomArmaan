@@ -17,7 +17,7 @@
 ---
 
 ### 🐍 Contribution Journey
-![Snake Animation](https://raw.githubusercontent.com/ArmaanSingh03/ArmaanSingh03/output/github-snake-dark.svg)
+![Snake Animation](https://raw.githubusercontent.com/armaansingh03/armaansingh03/output/github-snake-dark.svg)
 ---
 
 ### 💻 Tech Stack & Tools
