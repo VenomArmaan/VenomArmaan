@@ -36,9 +36,9 @@
 
 ### 📊 My GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=venomarmaan&show_icons=true&theme=radical&hide_border=true" alt="Armaan's Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=armaansingh03&show_icons=true&theme=radical&hide_border=true" alt="Armaan's Stats" />
   <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venomarmaan&layout=compact&theme=vision-glow&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=armaansignh03&layout=compact&theme=vision-glow&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
@@ -60,5 +60,5 @@
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=venomarmaan&color=blueviolet" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=armaansingh03&color=blueviolet" alt="Profile Views" />
 </div>
